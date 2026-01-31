@@ -1,0 +1,8 @@
+
+{
+  "name": "MyAQI",
+  "description": "Your Environmental Intelligence platform with localized AQI alerts and personalized insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
